@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-03",
   "publishedSlugs": [
     "what-information-should-you-put-on-a-resume",
     "what-is-a-resume-and-what-is-it-used-for",
@@ -24,7 +24,11 @@
     "how-to-use-ai-to-optimize-your-resume-for-ats-success",
     "mastering-the-job-hunt-with-ai",
     "mastering-the-applicant-tracking-system",
-    "mastering-ai-for-professional-document-creation"
+    "mastering-ai-for-professional-document-creation",
+    "best-resume-power-verbs",
+    "how-to-use-an-ai-resume-builder-to-land-your-next-job",
+    "how-to-use-an-ai-resume-builder-effectively",
+    "mastering-the-ats-how-to-get-your-resume-past-the-gatekeepers"
   ],
   "productPages": [
     {
@@ -2805,9 +2809,10 @@
   ],
   "activeGraph": {
     "what-information-should-you-put-on-a-resume": {
-      "title": "What to Put on a Resume in 2026 (Guide) | CareerNest",
+      "title": "What to Put on a Resume in 2026 (Guide)",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
+        "/blog/best-resume-power-verbs",
         "/blog/how-to-write-resume-bullet-points-that-show-impact",
         "/blog/how-to-write-a-resume-step-by-step",
         "/blog/how-to-optimize-your-resume-skills-using-an-ai-resume-builder",
@@ -2823,7 +2828,7 @@
       ]
     },
     "what-is-a-resume-and-what-is-it-used-for": {
-      "title": "What Is a Resume and What Is It Used For? (Guide) | CareerNest",
+      "title": "What Is a Resume and What Is It Used For?",
       "outboundBlog": [
         "/blog/how-to-write-resume-bullet-points-that-show-impact",
         "/blog/15-common-resume-mistakes-that-can-cost-you-an-interview",
@@ -2838,7 +2843,7 @@
       ]
     },
     "how-long-should-a-resume-be": {
-      "title": "How Long Should a Resume Be in 2026? (1 vs. 2 Page Guide) | CareerNest",
+      "title": "How Long Should a Resume Be in 2026? (Guide)",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
         "/blog/how-to-write-a-resume-with-no-work-experience",
@@ -2858,7 +2863,7 @@
       ]
     },
     "how-to-write-a-resume-for-2026": {
-      "title": "How to Write a Resume for 2026: The Modern Professional Standard | CareerNest",
+      "title": "How to Write a Resume for 2026: Modern Guide",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
         "/blog/what-information-should-you-put-on-a-resume",
@@ -2879,7 +2884,7 @@
       ]
     },
     "what-is-the-best-resume-format": {
-      "title": "What Is the Best Resume Format? Modern Strategies for Every Career Stage | CareerNest",
+      "title": "What Is the Best Resume Format in 2026?",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
         "/blog/ai-resume-builder-vs-writing-a-resume-from-scratch",
@@ -2899,7 +2904,7 @@
       ]
     },
     "how-to-write-a-resume-step-by-step": {
-      "title": "How to Write a Resume Step by Step: Mastering Bullet Points & Metrics | CareerNest",
+      "title": "How to Write a Resume Step by Step (2026)",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
         "/blog/what-to-look-for-in-a-resume-builder",
@@ -2921,7 +2926,7 @@
       ]
     },
     "how-to-write-a-resume-with-no-work-experience": {
-      "title": "How to Write a Resume With No Work Experience (2026 Guide) | CareerNest",
+      "title": "How to Write a Resume With No Work Experience",
       "outboundBlog": [
         "/blog/what-is-an-ai-resume-builder",
         "/blog/what-is-a-resume-and-what-is-it-used-for",
@@ -2940,7 +2945,7 @@
       ]
     },
     "how-to-write-resume-bullet-points-that-show-impact": {
-      "title": "How to Write Resume Bullet Points That Show Impact | CareerNest",
+      "title": "Write Resume Bullet Points That Show Impact",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
         "/blog/should-you-use-an-ai-resume-builder",
@@ -2961,7 +2966,7 @@
       ]
     },
     "15-common-resume-mistakes-that-can-cost-you-an-interview": {
-      "title": "15 Common Resume Mistakes That Can Cost You an Interview | CareerNest",
+      "title": "15 Common Resume Mistakes to Avoid in 2026",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
         "/blog/how-to-write-resume-bullet-points-that-show-impact",
@@ -2986,7 +2991,7 @@
       ]
     },
     "how-to-choose-the-right-ai-resume-builder-for-your-career-transition": {
-      "title": "How to Choose the Right AI Resume Builder for Your Career Transition | CareerNest",
+      "title": "How to Choose the Right AI Resume Builder",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
         "/blog/what-information-should-you-put-on-a-resume",
@@ -3012,7 +3017,7 @@
       ]
     },
     "how-to-optimize-your-resume-skills-using-an-ai-resume-builder": {
-      "title": "How to Optimize Your Resume Skills Using an AI Resume Builder | CareerNest",
+      "title": "How to Optimize Resume Skills with AI",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
         "/blog/15-common-resume-mistakes-that-can-cost-you-an-interview",
@@ -3038,7 +3043,7 @@
       ]
     },
     "ai-resume-builder-vs-writing-a-resume-from-scratch": {
-      "title": "AI Resume Builder vs. Writing a Resume From Scratch: The CareerNest Guide",
+      "title": "AI Resume Builder vs Writing From Scratch",
       "outboundBlog": [
         "/blog/what-is-an-ai-resume-builder",
         "/blog/mastering-ai-resume-writing",
@@ -3062,7 +3067,7 @@
       ]
     },
     "should-you-use-an-ai-resume-builder": {
-      "title": "Should You Use an AI Resume Builder? (Pros, Cons & ATS Reality)",
+      "title": "Should You Use an AI Resume Builder?",
       "outboundBlog": [
         "/blog/how-to-use-ai-to-optimize-your-resume-for-ats-success",
         "/blog/what-information-should-you-put-on-a-resume",
@@ -3087,7 +3092,7 @@
       ]
     },
     "free-resume-builder-vs-making-a-resume-manually": {
-      "title": "Free Resume Builder vs. Manual: Which Wins in 2026?",
+      "title": "Free Resume Builder vs Manual: 2026 Guide",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
         "/blog/how-long-should-a-resume-be",
@@ -3112,7 +3117,7 @@
       ]
     },
     "what-to-look-for-in-a-resume-builder": {
-      "title": "What to Look for in an AI Resume Builder: A Buyer’s Guide for 2026",
+      "title": "What to Look for in an AI Resume Builder",
       "outboundBlog": [
         "/blog/what-is-an-ai-resume-builder",
         "/blog/what-is-a-resume-and-what-is-it-used-for",
@@ -3137,7 +3142,7 @@
       ]
     },
     "what-is-an-ai-resume-builder": {
-      "title": "What Is an AI Resume Builder? How It Works & Key Benefits",
+      "title": "What Is an AI Resume Builder? Key Benefits",
       "outboundBlog": [
         "/blog/what-is-a-resume-and-what-is-it-used-for",
         "/blog/what-to-look-for-in-a-resume-builder",
@@ -3150,7 +3155,9 @@
         "/blog/how-to-write-a-resume-with-no-work-experience",
         "/blog/how-to-write-resume-bullet-points-that-show-impact",
         "/blog/mastering-the-ai-resume-guide",
-        "/blog/mastering-ai-for-professional-document-creation"
+        "/blog/mastering-ai-for-professional-document-creation",
+        "/blog/how-to-use-an-ai-resume-builder-to-land-your-next-job",
+        "/blog/how-to-use-an-ai-resume-builder-effectively"
       ],
       "outboundProduct": [
         "/resume-builder",
@@ -3162,7 +3169,7 @@
       ]
     },
     "leveraging-ai-for-your-resume": {
-      "title": "Leveraging AI for Your Resume: A Strategy for Success",
+      "title": "Leveraging AI for Your Resume: 2026 Guide",
       "outboundBlog": [
         "/blog/what-is-an-ai-resume-builder",
         "/blog/what-information-should-you-put-on-a-resume",
@@ -3192,7 +3199,7 @@
       ]
     },
     "mastering-the-ai-resume-guide": {
-      "title": "Mastering the AI Resume: A Guide for Modern Job Seekers",
+      "title": "Mastering the AI Resume: Guide for Job Seekers",
       "outboundBlog": [
         "/blog/what-information-should-you-put-on-a-resume",
         "/blog/what-is-an-ai-resume-builder",
@@ -3216,7 +3223,7 @@
       ]
     },
     "mastering-ai-resume-writing": {
-      "title": "Mastering AI Resume Writing: A Strategic Guide for Modern Professionals",
+      "title": "Mastering AI Resume Writing: 2026 Guide",
       "outboundBlog": [
         "/blog/what-is-an-ai-resume-builder",
         "/blog/ai-resume-builder-vs-writing-a-resume-from-scratch",
@@ -3239,7 +3246,7 @@
       ]
     },
     "how-to-use-ai-to-optimize-your-resume-for-ats-success": {
-      "title": "How to Use AI to Optimize Your Resume for ATS Success",
+      "title": "How to Use AI to Optimize Your Resume for ATS",
       "outboundBlog": [
         "/blog/what-information-should-you-put-on-a-resume",
         "/blog/how-to-optimize-your-resume-skills-using-an-ai-resume-builder",
@@ -3249,7 +3256,9 @@
         "/blog/what-to-look-for-in-a-resume-builder",
         "/blog/15-common-resume-mistakes-that-can-cost-you-an-interview",
         "/blog/mastering-the-applicant-tracking-system",
-        "/blog/free-resume-builder-vs-making-a-resume-manually"
+        "/blog/free-resume-builder-vs-making-a-resume-manually",
+        "/blog/how-to-use-an-ai-resume-builder-effectively",
+        "/blog/mastering-the-ats-how-to-get-your-resume-past-the-gatekeepers"
       ],
       "outboundProduct": [
         "/resume-builder",
@@ -3262,7 +3271,7 @@
       ]
     },
     "mastering-the-job-hunt-with-ai": {
-      "title": "Mastering the Job Hunt: How to Leverage AI for Career Growth",
+      "title": "Mastering the Job Hunt: AI for Career Growth",
       "outboundBlog": [
         "/blog/what-information-should-you-put-on-a-resume",
         "/blog/how-to-choose-the-right-ai-resume-builder-for-your-career-transition",
@@ -3285,7 +3294,7 @@
       ]
     },
     "mastering-the-applicant-tracking-system": {
-      "title": "Mastering the Applicant Tracking System: A Guide for Modern Job Seekers",
+      "title": "Mastering the Applicant Tracking System",
       "outboundBlog": [
         "/blog/what-is-an-ai-resume-builder",
         "/blog/what-information-should-you-put-on-a-resume",
@@ -3298,7 +3307,8 @@
         "/blog/15-common-resume-mistakes-that-can-cost-you-an-interview",
         "/blog/how-to-use-ai-to-optimize-your-resume-for-ats-success",
         "/blog/free-resume-builder-vs-making-a-resume-manually",
-        "/blog/how-to-write-a-resume-for-2026"
+        "/blog/how-to-write-a-resume-for-2026",
+        "/blog/mastering-the-ats-how-to-get-your-resume-past-the-gatekeepers"
       ],
       "outboundProduct": [
         "/resume-builder",
@@ -3328,6 +3338,70 @@
         "/templates",
         "/ats-score-checker",
         "/interview-prep",
+        "/ats-score-checker",
+        "/resume-builder"
+      ]
+    },
+    "best-resume-power-verbs": {
+      "title": "100+ Best Resume Action Verbs (2026)",
+      "outboundBlog": [
+        "/blog/what-information-should-you-put-on-a-resume",
+        "/blog/what-is-the-best-resume-format",
+        "/blog/how-to-write-resume-bullet-points-that-show-impact"
+      ],
+      "outboundProduct": [
+        "/resume-examples",
+        "/ats-score-checker",
+        "/templates",
+        "/interview-prep"
+      ]
+    },
+    "how-to-use-an-ai-resume-builder-to-land-your-next-job": {
+      "title": "How to Use an AI Resume Builder to Land Your Next Job",
+      "outboundBlog": [
+        "/blog/what-is-an-ai-resume-builder",
+        "/blog/what-is-the-best-resume-format",
+        "/blog/best-resume-power-verbs",
+        "/blog/how-to-write-resume-bullet-points-that-show-impact",
+        "/blog/what-information-should-you-put-on-a-resume"
+      ],
+      "outboundProduct": [
+        "/resume-builder",
+        "/resume-examples",
+        "/templates",
+        "/ats-score-checker",
+        "/interview-prep",
+        "/resume-builder"
+      ]
+    },
+    "how-to-use-an-ai-resume-builder-effectively": {
+      "title": "How to Use an AI Resume Builder Effectively",
+      "outboundBlog": [
+        "/blog/should-you-use-an-ai-resume-builder",
+        "/blog/what-to-look-for-in-a-resume-builder",
+        "/blog/how-to-choose-the-right-ai-resume-builder-for-your-career-transition",
+        "/blog/best-resume-power-verbs"
+      ],
+      "outboundProduct": [
+        "/resume-examples",
+        "/ats-score-checker",
+        "/resume-builder",
+        "/interview-prep"
+      ]
+    },
+    "mastering-the-ats-how-to-get-your-resume-past-the-gatekeepers": {
+      "title": "Mastering the ATS: Get Resume Past Gatekeepers",
+      "outboundBlog": [
+        "/blog/mastering-the-applicant-tracking-system",
+        "/blog/what-information-should-you-put-on-a-resume",
+        "/blog/how-to-use-ai-to-optimize-your-resume-for-ats-success",
+        "/blog/what-is-the-best-resume-format",
+        "/blog/how-long-should-a-resume-be"
+      ],
+      "outboundProduct": [
+        "/templates",
+        "/resume-examples",
+        "/ats-score-checker",
         "/ats-score-checker",
         "/resume-builder"
       ]
