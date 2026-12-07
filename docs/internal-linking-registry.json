@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-07",
   "publishedSlugs": [
     "what-information-should-you-put-on-a-resume",
     "what-is-a-resume-and-what-is-it-used-for",
@@ -28,7 +28,9 @@
     "best-resume-power-verbs",
     "how-to-use-an-ai-resume-builder-to-land-your-next-job",
     "how-to-use-an-ai-resume-builder-effectively",
-    "mastering-the-ats-how-to-get-your-resume-past-the-gatekeepers"
+    "mastering-the-ats-how-to-get-your-resume-past-the-gatekeepers",
+    "free-ai-resume-builder-vs-paid-resume-builder",
+    "mastering-the-modern-job-search-a-guide-to-standing-out"
   ],
   "productPages": [
     {
@@ -3006,7 +3008,9 @@
         "/blog/how-to-optimize-your-resume-skills-using-an-ai-resume-builder",
         "/blog/15-common-resume-mistakes-that-can-cost-you-an-interview",
         "/blog/how-to-write-a-resume-with-no-work-experience",
-        "/blog/how-to-write-a-resume-step-by-step"
+        "/blog/how-to-write-a-resume-step-by-step",
+        "/blog/free-ai-resume-builder-vs-paid-resume-builder",
+        "/blog/mastering-the-modern-job-search-a-guide-to-standing-out"
       ],
       "outboundProduct": [
         "/templates",
@@ -3054,7 +3058,8 @@
         "/blog/15-common-resume-mistakes-that-can-cost-you-an-interview",
         "/blog/how-to-write-resume-bullet-points-that-show-impact",
         "/blog/leveraging-ai-for-your-resume",
-        "/blog/how-to-write-a-resume-step-by-step"
+        "/blog/how-to-write-a-resume-step-by-step",
+        "/blog/free-ai-resume-builder-vs-paid-resume-builder"
       ],
       "outboundProduct": [
         "/resume-builder",
@@ -3080,7 +3085,8 @@
         "/blog/how-to-write-a-resume-with-no-work-experience",
         "/blog/what-is-the-best-resume-format",
         "/blog/how-to-optimize-your-resume-skills-using-an-ai-resume-builder",
-        "/blog/leveraging-ai-for-your-resume"
+        "/blog/leveraging-ai-for-your-resume",
+        "/blog/free-ai-resume-builder-vs-paid-resume-builder"
       ],
       "outboundProduct": [
         "/resume-builder",
@@ -3105,7 +3111,8 @@
         "/blog/15-common-resume-mistakes-that-can-cost-you-an-interview",
         "/blog/what-information-should-you-put-on-a-resume",
         "/blog/how-to-write-resume-bullet-points-that-show-impact",
-        "/blog/how-to-write-a-resume-step-by-step"
+        "/blog/how-to-write-a-resume-step-by-step",
+        "/blog/free-ai-resume-builder-vs-paid-resume-builder"
       ],
       "outboundProduct": [
         "/resume-builder",
@@ -3129,6 +3136,7 @@
         "/blog/mastering-ai-resume-writing",
         "/blog/how-long-should-a-resume-be",
         "/blog/how-to-write-resume-bullet-points-that-show-impact",
+        "/blog/free-ai-resume-builder-vs-paid-resume-builder",
         "/blog/free-resume-builder-vs-making-a-resume-manually"
       ],
       "outboundProduct": [
@@ -3282,7 +3290,8 @@
         "/blog/what-to-look-for-in-a-resume-builder",
         "/blog/leveraging-ai-for-your-resume",
         "/blog/mastering-the-applicant-tracking-system",
-        "/blog/how-to-write-a-resume-for-2026"
+        "/blog/how-to-write-a-resume-for-2026",
+        "/blog/mastering-the-modern-job-search-a-guide-to-standing-out"
       ],
       "outboundProduct": [
         "/resume-builder",
@@ -3363,7 +3372,8 @@
         "/blog/what-is-the-best-resume-format",
         "/blog/best-resume-power-verbs",
         "/blog/how-to-write-resume-bullet-points-that-show-impact",
-        "/blog/what-information-should-you-put-on-a-resume"
+        "/blog/what-information-should-you-put-on-a-resume",
+        "/blog/mastering-the-modern-job-search-a-guide-to-standing-out"
       ],
       "outboundProduct": [
         "/resume-builder",
@@ -3396,6 +3406,7 @@
         "/blog/what-information-should-you-put-on-a-resume",
         "/blog/how-to-use-ai-to-optimize-your-resume-for-ats-success",
         "/blog/what-is-the-best-resume-format",
+        "/blog/mastering-the-modern-job-search-a-guide-to-standing-out",
         "/blog/how-long-should-a-resume-be"
       ],
       "outboundProduct": [
@@ -3404,6 +3415,43 @@
         "/ats-score-checker",
         "/ats-score-checker",
         "/resume-builder"
+      ]
+    },
+    "free-ai-resume-builder-vs-paid-resume-builder": {
+      "title": "Free AI Resume Builder vs. Paid: Is the Upgrade Worth It?",
+      "outboundBlog": [
+        "/blog/should-you-use-an-ai-resume-builder",
+        "/blog/what-to-look-for-in-a-resume-builder",
+        "/blog/free-resume-builder-vs-making-a-resume-manually",
+        "/blog/how-to-use-an-ai-resume-builder-effectively",
+        "/blog/what-is-the-best-resume-format"
+      ],
+      "outboundProduct": [
+        "/ats-score-checker",
+        "/templates",
+        "/resume-examples",
+        "/resume-builder",
+        "/ats-score-checker"
+      ]
+    },
+    "mastering-the-modern-job-search-a-guide-to-standing-out": {
+      "title": "Mastering the Modern Job Search: Guide to Standing Out",
+      "outboundBlog": [
+        "/blog/mastering-the-job-hunt-with-ai",
+        "/blog/mastering-the-ats-how-to-get-your-resume-past-the-gatekeepers",
+        "/blog/what-is-the-best-resume-format",
+        "/blog/how-to-choose-the-right-ai-resume-builder-for-your-career-transition",
+        "/blog/how-to-write-resume-bullet-points-that-show-impact",
+        "/blog/how-long-should-a-resume-be"
+      ],
+      "outboundProduct": [
+        "/templates",
+        "/ats-score-checker",
+        "/resume-examples",
+        "/interview-prep",
+        "/resume-examples",
+        "/resume-builder",
+        "/interview-prep"
       ]
     }
   }
